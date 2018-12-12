@@ -12,4 +12,4 @@ The content below will be used to populate the page at https://developer.ibm.com
 | Demo video  |   |
 | Why should I contribute?  |  |
 | What technology problem will I help solve?  |  |
-| How will Helpchain help my community?  |   |
+| How will Frida help my community?  |   |
