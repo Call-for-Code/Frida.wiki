@@ -1,4 +1,4 @@
-# Draft content for the IBM Developer Project page
+# The IBM Developer Project page
 
 The content below will be used to populate the page at https://developer.ibm.com/code/open/projects/frida/, similar to https://developer.ibm.com/code/open/projects/accessibility-probe-accprobe/ for example.
 
